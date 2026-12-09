@@ -1,0 +1,41 @@
+# Quartus Prime build artifacts
+synt/db/
+synt/incremental_db/
+synt/output_files/
+synt/simulation/
+synt/*.rpt
+synt/*.summary
+synt/*.smsg
+synt/*.pin
+synt/*.done
+synt/*.jdi
+synt/*.sld
+synt/*.sof
+synt/*.pof
+synt/*.qws
+synt/c5_pin_model_dump.txt
+
+# Platform Designer generated files
+sopc/nios/synthesis/
+sopc/nios/simulation/
+sopc/.qsys_edit/
+synt/.qsys_edit/
+*.sopcinfo
+*.bsf
+*.cmp
+
+# ModelSim / Questa
+sim/work/
+*.wlf
+transcript
+
+# Software build artifacts & IDE metadata
+soft/.metadata/
+soft/bsp/
+soft/app/build/
+soft/app/obj/
+*.elf
+*.hex
+*.map
+*.objdump
+*.bak
