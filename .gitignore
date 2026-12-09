@@ -39,3 +39,5 @@ soft/app/obj/
 *.map
 *.objdump
 *.bak
+
+.vscode/
