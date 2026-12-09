@@ -1,4 +1,4 @@
-# Nios V SoPC — Digital Spirit Level (ADXL345 + I²C)
+# Nios V SoPC System on FPGA
 
 An Intel/Altera Nios V (RISC-V, 50 MHz) softcore System-on-Chip built with Platform Designer (Qsys) and Quartus Prime on DE-SoC, reading the onboard **ADXL345** 3-axis accelerometer over **I²C** to implement a digital spirit level displayed on 10 LEDs.
 
@@ -10,13 +10,10 @@ An Intel/Altera Nios V (RISC-V, 50 MHz) softcore System-on-Chip built with Platf
 - **Parallel I/O (`PIO_0`)**: Drives the 10 onboard LEDs (`LEDs[9:0]`) to indicate tilt angle.
 - **JTAG UART**: Serial debug console over USB-Blaster (`juart-terminal`).
 
-<!-- Save exported figures from the lab report into docs/ and uncomment below:
 ### System Block Diagram
-![System Architecture](docs/system_architecture.png)
+![System Architecture](system_architecture.png)
 
-### I²C Verification (JTAG UART)
-![ADXL345 Device ID](docs/jtag_uart_devid.png)
--->
+
 
 ## How It Works
 
